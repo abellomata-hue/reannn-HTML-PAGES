@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rean Mata | Portfolio</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background: linear-gradient(135deg,#fde2e4,#f8edeb,#fae1dd);
+    color:#4a2b34;
+}
+
+/* ===== HEADER ===== */
+header{
+    text-align:center;
+    padding:80px 20px 40px;
+}
+
+header h1{
+    font-size:2.8rem;
+    font-weight:600;
+    color:#c9184a;
+}
+
+header p{
+    margin-top:8px;
+    font-size:1rem;
+    font-weight:400;
+    color:#6d3b47;
+}
+
+.nav-buttons{
+    margin-top:25px;
+}
+
+.nav-buttons a{
+    text-decoration:none;
+    color:#6d3b47;
+    background:#ffd6e0;
+    padding:8px 22px;
+    margin:0 6px;
+    border-radius:25px;
+    font-size:0.9rem;
+    font-weight:500;
+    transition:0.3s ease;
+}
+
+.nav-buttons a:hover{
+    background:#ffb3c6;
+}
+
+/* ===== SECTIONS ===== */
+section{
+    width:90%;
+    max-width:900px;
+    margin:50px auto;
+}
+
+.card{
+    background:#ffffffb0;
+    border-radius:18px;
+    padding:32px;
+    box-shadow:0 12px 30px rgba(201,24,74,0.15);
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:15px;
+    font-size:1.6rem;
+    font-weight:600;
+    color:#c9184a;
+}
+
+/* ===== PROJECTS ===== */
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:22px;
+}
+
+.project-card{
+    background:#ffffffc4;
+    border-radius:18px;
+    padding:22px;
+    box-shadow:0 10px 25px rgba(201,24,74,0.12);
+    transition:0.3s ease;
+}
+
+.project-card:hover{
+    transform:translateY(-4px);
+}
+
+.project-card h3{
+    font-size:1.05rem;
+    font-weight:600;
+    color:#a4133c;
+    margin-bottom:6px;
+}
+
+.project-card p{
+    font-size:0.9rem;
+    line-height:1.5;
+}
+
+/* ===== CONTACT ===== */
+#contact{
+    display:flex;
+    justify-content:center;
+}
+
+.contact-box{
+    width:100%;
+    max-width:500px;
+    text-align:center;
+}
+
+/* ===== FOOTER ===== */
+footer{
+    text-align:center;
+    padding:30px;
+    font-size:0.85rem;
+    color:#6d3b47;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Rean Mata</h1>
+    <p>Web Developer · Clean UI · Modern Design</p>
+
+    <div class="nav-buttons">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</header>
+
+<section id="about">
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+            Hi, I’m <strong>Rean Mata</strong>. I focus on building clean, modern,
+            and user-friendly websites. I enjoy working with soft pastel designs,
+            structured layouts, and efficient front-end development.
+        </p>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+        <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>Minimal personal portfolio using HTML and CSS.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Student Management System</h3>
+            <p>CRUD-based web system for managing student data.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Login & Registration</h3>
+            <p>Authentication system with form validation.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="card contact-box">
+        <h2>Contact</h2>
+        <p>Email: reanmata@email.com</p>
+        <p>GitHub: github.com/reanmata</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Rean Mata · Portfolio
+</footer>
+
+</body>
+</html>
